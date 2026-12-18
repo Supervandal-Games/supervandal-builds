@@ -6601,9 +6601,25 @@
     "virtua-gunner": {
       "title": "Virtua Gunner",
       "description": "3D Arcade Rail-Shooter — Mitrailleuse lourde sur Jeep & Physique de chaine 2D/3D",
-      "appName": "Virtua Gunner Alpha 1",
-      "package": "com.supervandal.virtuagunner.alpha1",
+      "appName": "Virtua Gunner",
+      "package": "com.supervandal.virtuagunner",
       "builds": [
+        {
+          "versionName": "0.4.2",
+          "versionCode": 6,
+          "appName": "Virtua Gunner",
+          "package": "com.supervandal.virtuagunner",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "virtua-gunner-android-v0.4.2",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/virtua-gunner-android-v0.4.2/virtua-gunner-v0.4.2-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/virtua-gunner-android-latest/virtua-gunner.apk",
+          "size": 61899233,
+          "sha256": "43644f3e1bc2479f7e75b030be55a6f8b14c0eb5fd3a908cd81998f427f084db",
+          "notes": "Engine v0.5.439 upgrade, inverted sun + LightUnits::Display fix, Android Back/Pause & TimeScale=0 pause freeze, modal guards, zero-rebuild SDF HUD scaling, svtrack preload & audio cache, Teleport cuts, guardrails 120->192, MSAA 4x, Compact 24B, 10 shader presets stripped, R8 minify",
+          "date": "2026-12-18T05:00:41+00:00"
+        },
         {
           "versionName": "0.4.1",
           "versionCode": 5,

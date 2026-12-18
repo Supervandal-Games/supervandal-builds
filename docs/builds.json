@@ -923,8 +923,24 @@
     "cannon-smash": {
       "title": "Bullet Smash",
       "appName": "Bullet Smash",
-      "package": "com.supervandal.gunsmash.alpha1",
+      "package": "com.supervandal.bulletsmash",
       "builds": [
+        {
+          "versionName": "2.41",
+          "versionCode": 114,
+          "appName": "Bullet Smash",
+          "package": "com.supervandal.bulletsmash",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "cannon-smash-android-v2.41",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/cannon-smash-android-v2.41/cannon-smash-v2.41-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/cannon-smash-android-latest/cannon-smash.apk",
+          "size": 109351695,
+          "sha256": "3b262ea0741fb0f958b630066d7adb1e3003126cfd9b78d285012f3dc9a2cbd7",
+          "notes": "Engine v0.5.439 upgrade, DebrisComponent D-28 fix, YoYoCue/snprintf/64-bit mask/Euler/Bandit/TitleSign fixes, Android Back/Pause & 6 modal guards, SDF zero-rebuild floats/combo, audio preload & cache, Firestore FetchBoard cache fix, atomic deferred saves, AssetPreload OnDemand + daily3d keep fix, Compact 24B, 10 shader presets stripped, R8 minify",
+          "date": "2026-12-18T06:00:09+00:00"
+        },
         {
           "versionName": "1.90",
           "versionCode": 113,

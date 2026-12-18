@@ -4854,9 +4854,25 @@
     },
     "rocket-flow": {
       "title": "rocket-flow",
-      "appName": "Rocket Flow Alpha 1",
-      "package": "com.supervandal.rocketflow.alpha1",
+      "appName": "Rocket Flow",
+      "package": "com.bedtimesystems.rocketflow",
       "builds": [
+        {
+          "versionName": "3.3.4",
+          "versionCode": 25,
+          "appName": "Rocket Flow",
+          "package": "com.bedtimesystems.rocketflow",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "rocket-flow-android-v3.3.4",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/rocket-flow-android-v3.3.4/rocket-flow-v3.3.4-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/rocket-flow-android-latest/rocket-flow.apk",
+          "size": 75333147,
+          "sha256": "279934578c4eb0e04bbb43f5f033dfbdc8a5400da0d3dabecccc7546392ce9ed",
+          "notes": "Engine v0.5.439 upgrade, Display point lights, Supervandal scene stripping fix, full modal guards, AdMob veil fix, single async writer, Box3D/Box2D stripped, MSAA 4x, R8 minify",
+          "date": "2026-12-18T03:31:37+00:00"
+        },
         {
           "versionName": "0.16.0",
           "versionCode": 24,

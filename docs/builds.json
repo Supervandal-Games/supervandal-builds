@@ -2740,9 +2740,25 @@
     },
     "squishy-ball": {
       "title": "squishy-ball",
-      "appName": "Squishy Ball Alpha 1",
-      "package": "com.supervandal.squishyball.alpha1",
+      "appName": "Squishy Ball",
+      "package": "com.supervandal.squishyball",
       "builds": [
+        {
+          "versionName": "0.24.3",
+          "versionCode": 40,
+          "appName": "Squishy Ball",
+          "package": "com.supervandal.squishyball",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "squishy-ball-android-v0.24.3",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/squishy-ball-android-v0.24.3/squishy-ball-v0.24.3-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/squishy-ball-android-latest/squishy-ball.apk",
+          "size": 80796873,
+          "sha256": "2e5737e376acbc1c3ec9e191a5305618da287e31162a5f4b48329bd8a88f6b33",
+          "notes": "Engine v0.5.439 upgrade, Visual Scripting cleanup (SVNet/mbedTLS stripped), Box2D stripped, 120Hz dt fix, SDF zero-rebuild tint, 120Hz bumper/button early-out, MSAA 4x, Compact 16B meshes, 10 shader presets stripped, R8 minify",
+          "date": "2026-12-18T04:00:15+00:00"
+        },
         {
           "versionName": "0.24.2",
           "versionCode": 39,

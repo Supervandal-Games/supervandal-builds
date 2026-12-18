@@ -407,9 +407,25 @@
     },
     "not-rocket-science": {
       "title": "not-rocket-science",
-      "appName": "Not Rocket Science Alpha 1",
-      "package": "com.supervandal.notrocketscience.alpha1",
+      "appName": "Not Rocket Science",
+      "package": "com.supervandal.notrocketscience",
       "builds": [
+        {
+          "versionName": "0.22.1",
+          "versionCode": 32,
+          "appName": "Not Rocket Science",
+          "package": "com.supervandal.notrocketscience",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "not-rocket-science-android-v0.22.1",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/not-rocket-science-android-v0.22.1/not-rocket-science-v0.22.1-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/not-rocket-science-android-latest/not-rocket-science.apk",
+          "size": 73088191,
+          "sha256": "1ed3d05e57b588a8c47027ccfa6caa83d886fc3ca4dc29f8a40acf449d28b9f4",
+          "notes": "Mise a niveau moteur v0.5.439, correctif compilation NrsPlanets (StarEmissiveBoost), optimisations Android Planete/Nuages (MobileFast 32x32, MarchDivisor 4, FP16, maillages quantifies 24B, ETC1S Q192, OnDemand, R8, capteurs strippes), correctifs C++ Rule 22 (RefreshHud/PlaceDots/FxAt/PlayAt caches, bisection bot amortie, handles Entity sans pointeurs ECS bruts, Wallet::GetSpendable).",
+          "date": "2026-12-18T01:55:23+00:00"
+        },
         {
           "versionName": "0.12.0",
           "versionCode": 31,

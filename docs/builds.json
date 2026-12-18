@@ -6377,9 +6377,25 @@
           "package": "com.supervandal.game.alpha1"
         }
       },
-      "appName": "Plouf! Alpha 2",
-      "package": "com.supervandal.plouf.alpha2",
+      "appName": "Plouf!",
+      "package": "com.supervandal.plouf",
       "builds": [
+        {
+          "versionName": "0.7.4",
+          "versionCode": 6,
+          "appName": "Plouf!",
+          "package": "com.supervandal.plouf",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "plouf-android-v0.7.4",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/plouf-android-v0.7.4/plouf-v0.7.4-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/plouf-android-latest/plouf.apk",
+          "size": 96924215,
+          "sha256": "d571c5feb556199e69066e7296964ec747b62c2876419bea818e3afa3e91569b",
+          "notes": "Engine v0.5.439 upgrade, Clang & Android fixes, Back button, Rule 22 hitch optimizations, Box3D/Rewind stripped, R8 minify",
+          "date": "2026-12-18T02:57:52+00:00"
+        },
         {
           "versionName": "0.7.0",
           "versionCode": 5,

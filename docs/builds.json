@@ -5962,6 +5962,22 @@
       "package": "com.supervandal.mowflow",
       "builds": [
         {
+          "versionName": "0.2.2",
+          "versionCode": 4,
+          "appName": "Mow Flow",
+          "package": "com.supervandal.mowflow",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "mow-flow-android-v0.2.2",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/mow-flow-android-v0.2.2/mow-flow-v0.2.2-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/mow-flow-android-latest/mow-flow.apk",
+          "size": 72675533,
+          "sha256": "4fa06073ef3d8434a10d32b6d73afafa06e5adfd5c0abe24d77013240a7dc057",
+          "notes": "Hotfix KTX2 Y-flip (engine bug bc028f): TextureCompression=0 so UI/Supervandal textures render right-side-up",
+          "date": "2026-12-18T06:18:47+00:00"
+        },
+        {
           "versionName": "0.2.1",
           "versionCode": 3,
           "appName": "Mow Flow",

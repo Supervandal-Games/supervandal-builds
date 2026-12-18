@@ -411,6 +411,22 @@
       "package": "com.supervandal.notrocketscience",
       "builds": [
         {
+          "versionName": "0.22.2",
+          "versionCode": 33,
+          "appName": "Not Rocket Science",
+          "package": "com.supervandal.notrocketscience",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "not-rocket-science-android-v0.22.2",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/not-rocket-science-android-v0.22.2/not-rocket-science-v0.22.2-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/not-rocket-science-android-latest/not-rocket-science.apk",
+          "size": 74372287,
+          "sha256": "6be0751f2c5afb8bda2706f7f4881542e8b8965ab73aa3a05b5367276bc207d9",
+          "notes": "Hotfix KTX2 Y-flip (engine bug bc028f): TextureCompression=0 so UI/flags/lab/atlas textures render right-side-up",
+          "date": "2026-12-18T06:27:31+00:00"
+        },
+        {
           "versionName": "0.22.1",
           "versionCode": 32,
           "appName": "Not Rocket Science",

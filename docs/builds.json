@@ -5216,9 +5216,25 @@
     },
     "justice-dogs": {
       "title": "Justice Dogs",
-      "appName": "Justice Dogs Alpha 1",
-      "package": "com.supervandal.justicedogs.alpha1",
+      "appName": "Justice Dogs",
+      "package": "com.supervandal.justicedogs",
       "builds": [
+        {
+          "versionName": "0.24.1",
+          "versionCode": 29,
+          "appName": "Justice Dogs",
+          "package": "com.supervandal.justicedogs",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "justice-dogs-android-v0.24.1",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/justice-dogs-android-v0.24.1/justice-dogs-v0.24.1-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/justice-dogs-android-latest/justice-dogs.apk",
+          "size": 83715777,
+          "sha256": "65257af1469dd3eb408d4f31af54a5eec3390553029f4125dd2f23eb2ef50deb",
+          "notes": "Mise a niveau moteur v0.5.439, optimisations Android TBDR (FP16, MSAA 4x, ETC1S, maillages quantifies, R8, Rewind/HiZ desactives), correctifs C++ (haptique, debris, explosion en chaine, ecran Daily, wallet/pubs).",
+          "date": "2026-12-18T00:53:02+00:00"
+        },
         {
           "versionName": "0.24.0",
           "versionCode": 28,

@@ -6267,9 +6267,25 @@
           "package": "com.supervandal.game.alpha1"
         }
       },
-      "appName": "Wheelie Cross Alpha 2",
-      "package": "com.supervandal.wheeliecross.alpha2",
+      "appName": "Wheelie Cross",
+      "package": "com.supervandal.wheeliecross",
       "builds": [
+        {
+          "versionName": "0.11.1",
+          "versionCode": 7,
+          "appName": "Wheelie Cross",
+          "package": "com.supervandal.wheeliecross",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "wheelie-cross-android-v0.11.1",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/wheelie-cross-android-v0.11.1/wheelie-cross-v0.11.1-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/wheelie-cross-android-latest/wheelie-cross.apk",
+          "size": 63442741,
+          "sha256": "b44ecbf6d0166d39c92120785b7bf8928e9eedd5eb2ec39606a41c269a896199",
+          "notes": "Engine v0.5.439 upgrade, Box3D/Rewind/Sensor/HiZ/9 shader presets stripped, R8 minify, Clang headers, ParticleSimulationBackend::CPU, Android Back/Pause & 6 modal guards, multitouch slot fix, 58 DSP preloaded & entity cache, ghost loc cache",
+          "date": "2026-12-18T05:23:51+00:00"
+        },
         {
           "versionName": "0.4.1",
           "versionCode": 6,

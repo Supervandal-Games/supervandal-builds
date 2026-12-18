@@ -3375,8 +3375,24 @@
     "pinball-breaker": {
       "title": "pinball-breaker",
       "appName": "Flipbreak",
-      "package": "com.supervandal.pinballbreaker.alpha1",
+      "package": "com.supervandal.pinballbreaker",
       "builds": [
+        {
+          "versionName": "0.44.3",
+          "versionCode": 59,
+          "appName": "Flipbreak",
+          "package": "com.supervandal.pinballbreaker",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "pinball-breaker-android-v0.44.3",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/pinball-breaker-android-v0.44.3/pinball-breaker-v0.44.3-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/pinball-breaker-android-latest/pinball-breaker.apk",
+          "size": 85364459,
+          "sha256": "cbf5b446723209dac067dd998ea2fd538b0918310272e958f8af41d17dc6d2db",
+          "notes": "Mise a niveau moteur v0.5.439, optimisations Android TBDR (FP16, sommets 24B quantifies, Box2D strippe, 10/13 presets shaders strippes, R8 AndroidMinify, LegacySkyRadiometry explicite, TextureCompression=0 pour contourner bug KTX2 Y-flip), correctifs C++ (LightUnits::Display BallLight/EventLight, stabilite Euler TickKickers, bouton Retour Android OnBackPressed, particules CPU, fixes StockBall/GoldGate/m_PendingSpawns, 0 alloc 240 Hz & fuite m_TextBasePx).",
+          "date": "2026-12-18T02:25:02+00:00"
+        },
         {
           "versionName": "0.39.0",
           "versionCode": 58,

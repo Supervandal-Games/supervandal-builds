@@ -5316,6 +5316,22 @@
       "package": "com.supervandal.justicedogs",
       "builds": [
         {
+          "versionName": "0.24.2",
+          "versionCode": 30,
+          "appName": "Justice Dogs",
+          "package": "com.supervandal.justicedogs",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "justice-dogs-android-v0.24.2",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/justice-dogs-android-v0.24.2/justice-dogs-v0.24.2-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/justice-dogs-android-latest/justice-dogs.apk",
+          "size": 87935937,
+          "sha256": "fed8d5edd30051e3798cb5de0e73036bd8a8616c4fa7050f76e6891e225101c2",
+          "notes": "Hotfix KTX2 Y-flip (engine bug bc028f): TextureCompression=0 so UI/world textures render right-side-up",
+          "date": "2026-12-18T06:10:46+00:00"
+        },
+        {
           "versionName": "0.24.1",
           "versionCode": 29,
           "appName": "Justice Dogs",

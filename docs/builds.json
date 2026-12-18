@@ -5846,9 +5846,25 @@
     "mow-flow": {
       "title": "Mow Flow",
       "description": "Dessine d'un seul trait le chemin de ta tondeuse, lâche, et regarde-la tondre exactement ton geste.",
-      "appName": "Mow Flow Alpha 1",
-      "package": "com.supervandal.mowflow.alpha1",
+      "appName": "Mow Flow",
+      "package": "com.supervandal.mowflow",
       "builds": [
+        {
+          "versionName": "0.2.1",
+          "versionCode": 3,
+          "appName": "Mow Flow",
+          "package": "com.supervandal.mowflow",
+          "engineVersion": "0.5.439",
+          "config": "Release",
+          "channel": "debug",
+          "tag": "mow-flow-android-v0.2.1",
+          "downloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/mow-flow-android-v0.2.1/mow-flow-v0.2.1-release.apk",
+          "latestDownloadUrl": "https://github.com/Supervandal-Games/supervandal-builds/releases/download/mow-flow-android-latest/mow-flow.apk",
+          "size": 71077837,
+          "sha256": "e87248c55cbe69a31e9ca43f3a01fc3af0def7f1d6a38984d376bf24e4ef91e7",
+          "notes": "Mise a niveau moteur v0.5.439, optimisations Android TBDR (FP16, maillages quantifies 24B, ETC1S Q192, Box3D/HiZ/capteurs strippes, R8), correctifs C++ (avatars export_keep, particules CPU, lumiere Display, Band::Rebuild a la demande, cache ecran Win, MF_Async worker unique, Wallet/Ads).",
+          "date": "2026-12-18T01:19:46+00:00"
+        },
         {
           "versionName": "0.2.0",
           "versionCode": 2,
